@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**Mikha669/Mikha669** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋
 
-Here are some ideas to get you started:
+I'm an aspiring Cloud DevOps Engineer, currently building my foundations in cloud computing, Linux, networking, Python and DevOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently learning
+
+- Linux and Bash
+- Networking fundamentals
+- Python programming
+- Cloud computing fundamentals
+- DevOps fundamentals
+
+## 🎯 My goal
+
+My goal is to become a Cloud DevOps Engineer by developing practical skills in infrastructure, automation, cloud technologies and security.
+
+## 📚 My learning journey
+
+- Following the [Learn to Cloud](https://learntocloud.guide/) roadmap
+- Building my technical foundations step by step
+- Practicing and documenting my learning journey
+
+## 📫 Connect with me
+
+- GitHub: [@Mikha669](https://github.com/Mikha669)
+
